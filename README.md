@@ -1,11 +1,4 @@
-# COM748 — Precision Cancer Image Classification
-**Student:** Krishna Kumar Patel | **No:** 20079229 | **Supervisor:** Nouh Sabri
 
----
-
-## Project Structure
-
-```
 cancer_classification/
 │
 ├── main.py                        ← Entry point — runs full pipeline
@@ -72,8 +65,10 @@ python main.py --demo --archs resnet50 mobilenet_v2
 python main.py --skip-train  # Load existing checkpoints, re-evaluate only
 ```
 
----
+#  FINETUNE
+python main.py --finetune 
 
+---
 ## Datasets (Kaggle)
 
 | Dataset | Kaggle Slug | Modality |
@@ -81,7 +76,6 @@ python main.py --skip-train  # Load existing checkpoints, re-evaluate only
 | Breast Histopathology | `ambarish/breakhis` | Microscopy |
 | Skin Lesion (HAM10000) | `kmader/skin-cancer-mnist-ham10000` | Dermoscopy |
 | Lung CT (LC25000) | `andrewmvd/lung-and-colon-cancer-histopathological-images` | CT Scan |
-
 ---
 
 ## Architecture Summary

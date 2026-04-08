@@ -1,0 +1,11 @@
+env
+logs/
+datasets/
+checkpoints/
+testing/env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+datasets.zip
+testing.zip

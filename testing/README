@@ -1,0 +1,31 @@
+
+1.Open cancer classification folder
+
+2. go to tesing folder
+ cd testing
+
+3. Create virutal envrionmnet
+ python -m venv env
+
+4. Activate virtual envrionmnet
+ .\env\Scripts\activate
+
+5. Install packages
+pip install -r requirements.txt
+
+6. Now test
+
+for breast testing 
+python ./densenet201.py breast
+python ./mobilenet_v2.py breast
+python ./restnet50.py breast
+
+for skin testing 
+python ./densenet201.py skin
+python ./mobilenet_v2.py skin
+python ./restnet50.py skin
+
+for lung testing 
+python ./densenet201.py lung
+python ./mobilenet_v2.py lung
+python ./restnet50.py lung

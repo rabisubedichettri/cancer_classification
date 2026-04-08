@@ -35,11 +35,22 @@ DATASET_ROOTS = {
     for name in KAGGLE_DATASETS
 }
 
+DATASET_ROOTS = {
+    'breast': r'D:\project\cancer_classification\datasets\breast_fixed',
+    'skin':   r'D:\project\cancer_classification\datasets\skin_fixed',
+    'lung':   r'D:\project\cancer_classification\datasets\lung',
+}
+
 # ─── Model / Training ─────────────────────────────────────────────────────────
 ARCHITECTURES   = ["resnet50", "densenet201", "mobilenet_v2"]
 IMG_SIZE        = 224
-BATCH_SIZE      = 32
-NUM_EPOCHS      = 25
+# this is for cup vdersion
+# BATCH_SIZE      = 32
+# NUM_EPOCHS      = 25
+# this is for cuda version
+BATCH_SIZE  = 16    # down from 32 — safer for 8GB with DenseNet201
+NUM_EPOCHS  = 30    # increase since GPU will be fast
+
 LEARNING_RATE   = 1e-4
 WEIGHT_DECAY    = 1e-4
 PATIENCE        = 6          # early stopping
